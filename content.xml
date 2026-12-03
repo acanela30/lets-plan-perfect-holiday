@@ -1,0 +1,1107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202612030945221AKUNK</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261203094522L2BD9L</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Let&apos;s Plan Our Perfect Holiday!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Digital Tourist Leaflet - 2º ESO Inglés</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Almudena Canela Moreno</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso educativo de una Situación de Aprendizaje dirigida al alumnado de 2.º de ESO en la materia de Inglés. A través de un proyecto colaborativo, el alumnado investigará diferentes destinos turísticos y elaborará un folleto digital en inglés utilizando Canva para promocionarlos. Se trabajarán las destrezas comunicativas, la competencia digital, la creatividad y el respeto por la diversidad cultural mediante el uso responsable de herramientas digitales como Canva. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796251321975</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>70114c2a-b93d-4c64-bf87-666d973ef87f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>WELCOME!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>WELCOME!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>WELCOME!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>70114c2a-b93d-4c64-bf87-666d973ef87f</odePageId>
+      <odeBlockId>block-mx5bmjqv-h3j6d4fkg</odeBlockId>
+      <blockName>Welcome, students!</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>70114c2a-b93d-4c64-bf87-666d973ef87f</odePageId>
+          <odeBlockId>block-mx5bmjqv-h3j6d4fkg</odeBlockId>
+          <odeIdeviceId>idevice-1796167285879-9uoi7wj4c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>LET'S PLAN OUR PERFECT HOLIDAY!</strong></p>
+<p>Have you ever dreamed of travelling to an amazing destination? Are you ready to plan your perfect holiday?</p>
+<p>In this project, you will become travel agents! You will work in pairs or groups of three to discover an amazing destination and create a digital tourist leaflet in English.</p>
+<p>You will research interesting places, food, learn about different cultures, plan an itinerary and use digital tools to design your own tourist leaflet.</p>
+<p>Are you ready for the adventure? Let's get started!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796167285879-9uoi7wj4c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>LET'S PLAN OUR PERFECT HOLIDAY!</strong></p>\n<p>Have you ever dreamed of travelling to an amazing destination? Are you ready to plan your perfect holiday?</p>\n<p>In this project, you will become travel agents! You will work in pairs or groups of three to discover an amazing destination and create a digital tourist leaflet in English.</p>\n<p>You will research interesting places, food, learn about different cultures, plan an itinerary and use digital tools to design your own tourist leaflet.</p>\n<p>Are you ready for the adventure? Let's get started!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx5wolfi-obtzfgp8r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx5wolfi-obtzfgp8r</odePageId>
+      <odeBlockId>block-mx5wxvza-ayveb35fv</odeBlockId>
+      <blockName>Presentamos el proyecto</blockName>
+      <iconName>mi-assignment_add</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx5wolfi-obtzfgp8r</odePageId>
+          <odeBlockId>block-mx5wxvza-ayveb35fv</odeBlockId>
+          <odeIdeviceId>idevice-1796203086885-m5jnmw5ow</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace, tenéis una breve descripción con información de la tarea. </p>
+<p><a href="https://docs.google.com/document/d/1-EvWOzscFXNO8h9ZykuQlH-WQ3scRlhhh7UocsPJwsM/edit?usp=sharing" title="Comenzamos nuestro proyecto.">Comenzamos nuestro proyecto.</a></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796203086885-m5jnmw5ow","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace, tenéis una breve descripción con información de la tarea. </p>\n<p><a href=\"https://docs.google.com/document/d/1-EvWOzscFXNO8h9ZykuQlH-WQ3scRlhhh7UocsPJwsM/edit?usp=sharing\" title=\"Comenzamos nuestro proyecto.\">Comenzamos nuestro proyecto.</a></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx5x791j-1yuwcncy5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantías digitales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx5x791j-1yuwcncy5</odePageId>
+      <odeBlockId>block-mx6q9son-cbfxi6mc5</odeBlockId>
+      <blockName>Licencias digitales y seguridad.</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx5x791j-1yuwcncy5</odePageId>
+          <odeBlockId>block-mx6q9son-cbfxi6mc5</odeBlockId>
+          <odeIdeviceId>idevice-1796252351350-sxc9gp4dn</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><div class="fileAttachment-intro"><p>En el siguiente PDF, encontraréis una infografía con una lista de consejos sobre la protección de datos personales y licencias digitales que deberéis tener en cuenta en la realización de vuestro proyecto.</p></div><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--image"><a class="fileAttachment-link" href="{{context_path}}/content/resources/2.3. Licencias digitales y buenas prácticas (Almudena Canela Moreno) .jpg" download="2.3. Licencias digitales y buenas prácticas (Almudena Canela Moreno) .jpg">
+                <span class="fileAttachment-icon fileAttachment-icon--image" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">JPG</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">2.3. Licencias digitales y buenas prácticas (Almudena Canela Moreno) .jpg</span>
+                    <span class="fileAttachment-meta">218.2 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796252351350-sxc9gp4dn","intro":"<p>En el siguiente PDF, encontraréis una infografía con una lista de consejos sobre la protección de datos personales y licencias digitales que deberéis tener en cuenta en la realización de vuestro proyecto.</p>","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/2.3. Licencias digitales y buenas prácticas (Almudena Canela Moreno) .jpg","filename":"2.3. Licencias digitales y buenas prácticas (Almudena Canela Moreno) .jpg","mimeType":"image/jpeg","size":223408,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx5xzqtc-19ak6b2de</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx5xzqtc-19ak6b2de</odePageId>
+      <odeBlockId>block-mx6l33iz-esdbg556q</odeBlockId>
+      <blockName>DIGITAL TOURIST LEAFLET – LET&apos;S PLAN OUR PERFECT HOLIDAY!</blockName>
+      <iconName>mi-globe_location_pin</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx5xzqtc-19ak6b2de</odePageId>
+          <odeBlockId>block-mx6l33iz-esdbg556q</odeBlockId>
+          <odeIdeviceId>idevice-1796243640728-vko95b76y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p style="text-align: justify;">El producto final de esta situación de aprendizaje consiste en la creación de un folleto turístico digital en inglés, elaborado mediante la herramienta <span style="text-decoration: underline;">Canva</span>, en el que el alumnado presentará y promocionará un destino turístico elegido libremente.</p>
+<p style="text-align: justify;">El trabajo se realizará en parejas o pequeños grupos de tres alumnos. Para su elaboración, tendrán que investigar sobre el destino seleccionado, buscar información relevante, organizar un itinerario turístico de cinco días y redactar textos breves en inglés utilizando el vocabulario y las estructuras lingüísticas trabajadas en clase.</p>
+<p style="text-align: justify;">El folleto deberá incluir información sobre la localización del destino, sus principales atractivos turísticos, lugares de interés, actividades recomendadas e información útil para los viajeros. Además, incorporará imágenes, enlaces a recursos digitales y códigos QR que permitan ampliar la información y acceder a mapas o contenidos relacionados con el destino.</p>
+<p style="text-align: justify;">Finalmente, cada pareja o grupo presentará su folleto al resto de la clase, compartiendo el destino elegido y explicando las principales características de su propuesta de viaje.</p>
+<p style="text-align: justify;"><strong>OBJETIVOS:</strong></p>
+<p style="text-align: justify;">A través de este proyecto, el alumnado desarrollará su competencia comunicativa en lengua inglesa y su competencia digital, poniendo en práctica habilidades de búsqueda, selección y tratamiento crítico de la información, creación de contenidos digitales y trabajo cooperativo. Asimismo, se fomentará un uso responsable, seguro y respetuoso de las herramientas digitales y de los recursos con licencia.</p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796243640728-vko95b76y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p style=\"text-align: justify;\">El producto final de esta situación de aprendizaje consiste en la creación de un folleto turístico digital en inglés, elaborado mediante la herramienta <span style=\"text-decoration: underline;\">Canva</span>, en el que el alumnado presentará y promocionará un destino turístico elegido libremente.</p>\n<p style=\"text-align: justify;\">El trabajo se realizará en parejas o pequeños grupos de tres alumnos. Para su elaboración, tendrán que investigar sobre el destino seleccionado, buscar información relevante, organizar un itinerario turístico de cinco días y redactar textos breves en inglés utilizando el vocabulario y las estructuras lingüísticas trabajadas en clase.</p>\n<p style=\"text-align: justify;\">El folleto deberá incluir información sobre la localización del destino, sus principales atractivos turísticos, lugares de interés, actividades recomendadas e información útil para los viajeros. Además, incorporará imágenes, enlaces a recursos digitales y códigos QR que permitan ampliar la información y acceder a mapas o contenidos relacionados con el destino.</p>\n<p style=\"text-align: justify;\">Finalmente, cada pareja o grupo presentará su folleto al resto de la clase, compartiendo el destino elegido y explicando las principales características de su propuesta de viaje.</p>\n<p style=\"text-align: justify;\"><strong>OBJETIVOS:</strong></p>\n<p style=\"text-align: justify;\">A través de este proyecto, el alumnado desarrollará su competencia comunicativa en lengua inglesa y su competencia digital, poniendo en práctica habilidades de búsqueda, selección y tratamiento crítico de la información, creación de contenidos digitales y trabajo cooperativo. Asimismo, se fomentará un uso responsable, seguro y respetuoso de las herramientas digitales y de los recursos con licencia.</p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6l7zyk-kxk6dty2m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación de contenido</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenido</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6l7zyk-kxk6dty2m</odePageId>
+      <odeBlockId>block-mx6l8np9-mjtojea5s</odeBlockId>
+      <blockName>Herramientas y recursos para realizar el proyecto</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6l7zyk-kxk6dty2m</odePageId>
+          <odeBlockId>block-mx6l8np9-mjtojea5s</odeBlockId>
+          <odeIdeviceId>idevice-1796243900154-pkyo8ubrx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace de Padlet, podéis encontrar diferentes herramientas, recursos y tutoriales para poder llevar a cabo vuestro producto final. Como veréis, están clasificados por categorías. </p>
+<p>Hope you like it!</p>
+<p><a href="https://padlet.com/acanela_b5zj/let-s-plan-our-perfect-holiday-s025hw5bn8tnlha1u0wv" title="Padlet de recursos para el producto final.">Padlet de recursos</a></p>
+<p>Por otro lado, en el enlace a Symbaloo,  tenéis a la mano herramientas que os serán útiles en vuestro día a día como docentes. </p>
+<p><a href="https://www.symbaloo.com/shared/AAAACOYiy98AA42AhbHJww==" title="Symbaloo con herramientas útiles">Symbaloo con herramientas útiles</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796243900154-pkyo8ubrx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace de Padlet, podéis encontrar diferentes herramientas, recursos y tutoriales para poder llevar a cabo vuestro producto final. Como veréis, están clasificados por categorías. </p>\n<p>Hope you like it!</p>\n<p><a href=\"https://padlet.com/acanela_b5zj/let-s-plan-our-perfect-holiday-s025hw5bn8tnlha1u0wv\" title=\"Padlet de recursos para el producto final.\">Padlet de recursos</a></p>\n<p>Por otro lado, en el enlace a Symbaloo,  tenéis a la mano herramientas que os serán útiles en vuestro día a día como docentes. </p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAACOYiy98AA42AhbHJww==\" title=\"Symbaloo con herramientas útiles\">Symbaloo con herramientas útiles</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6li8df-mhb1n2vpb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6li8df-mhb1n2vpb</odePageId>
+      <odeBlockId>block-mx6lilng-cqtiau3w0</odeBlockId>
+      <blockName>Step by step</blockName>
+      <iconName>mi-overview</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6li8df-mhb1n2vpb</odePageId>
+          <odeBlockId>block-mx6lilng-cqtiau3w0</odeBlockId>
+          <odeIdeviceId>idevice-1796244364058-qi7im2ebg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¿Sabes cómo vamos a organizar nuestro viaje hacia el producto final?</strong></p>
+<p style="text-align: justify;">En la siguiente presentación interactiva de Genially encontrarás la temporalización de nuestro proyecto. Podrás descubrir cómo vamos a distribuir el trabajo a lo largo de las diferentes sesiones, cómo nos organizaremos, y qué herramientas y recursos digitales podremos utilizar en cada fase.</p>
+<p style="text-align: justify;">Cada sesión nos permitirá avanzar un poco más en nuestro reto: diseñar y crear nuestro propio folleto turístico digital en inglés.</p>
+<p style="text-align: justify;">¡Consulta la presentación, descubre qué tendrás que hacer en cada sesión!</p>
+<p><a href="https://view.genially.com/6b034c44873aab603491116e" title="Temporalización y guía del proyecto">Temporalización y guía del proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796244364058-qi7im2ebg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¿Sabes cómo vamos a organizar nuestro viaje hacia el producto final?</strong></p>\n<p style=\"text-align: justify;\">En la siguiente presentación interactiva de Genially encontrarás la temporalización de nuestro proyecto. Podrás descubrir cómo vamos a distribuir el trabajo a lo largo de las diferentes sesiones, cómo nos organizaremos, y qué herramientas y recursos digitales podremos utilizar en cada fase.</p>\n<p style=\"text-align: justify;\">Cada sesión nos permitirá avanzar un poco más en nuestro reto: diseñar y crear nuestro propio folleto turístico digital en inglés.</p>\n<p style=\"text-align: justify;\">¡Consulta la presentación, descubre qué tendrás que hacer en cada sesión!</p>\n<p><a href=\"https://view.genially.com/6b034c44873aab603491116e\" title=\"Temporalización y guía del proyecto\">Temporalización y guía del proyecto</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lpxxn-5t527ggd0</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 1: Elección del destino e investigación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1: Elección del destino e investigación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 1: Elección del destino e investigación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lpxxn-5t527ggd0</odePageId>
+      <odeBlockId>block-mx6lu8hz-zrz46x8up</odeBlockId>
+      <blockName>Destino e investigación</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lpxxn-5t527ggd0</odePageId>
+          <odeBlockId>block-mx6lu8hz-zrz46x8up</odeBlockId>
+          <odeIdeviceId>idevice-1796244906885-5tjj10115</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: descubrir nuestro destino y recopilar la información necesaria para promocionarlo como un lugar ideal para visitar. Cada pareja o grupo de tres alumnos elegirá una ciudad, región o país sobre el que elaborará su folleto turístico digital.</p>
+<p style="text-align: justify;"><strong>Organización</strong> <strong>temporal</strong>: 1 sesión (55 min aprox.)</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, páginas webs oficiales, Google Maps, Google Earth, etc.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796244906885-5tjj10115","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: descubrir nuestro destino y recopilar la información necesaria para promocionarlo como un lugar ideal para visitar. Cada pareja o grupo de tres alumnos elegirá una ciudad, región o país sobre el que elaborará su folleto turístico digital.</p>\n<p style=\"text-align: justify;\"><strong>Organización</strong> <strong>temporal</strong>: 1 sesión (55 min aprox.)</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, páginas webs oficiales, Google Maps, Google Earth, etc.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lq2ud-zkts6tarj</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 2: Planificación y elaboración del itinerario.</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2: Planificación y elaboración del itinerario.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 2: Planificación y elaboración del itinerario.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lq2ud-zkts6tarj</odePageId>
+      <odeBlockId>block-mx6oiz27-1visskt72</odeBlockId>
+      <blockName>Planificación e itinerario</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lq2ud-zkts6tarj</odePageId>
+          <odeBlockId>block-mx6oiz27-1visskt72</odeBlockId>
+          <odeIdeviceId>idevice-1796249420285-rsr9m1jhx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: organizar un viaje a una ciudad Europea de forma sostenible, distribuyendo las visitas y actividades de forma lógica y atractiva. El itinerario deberá estar bien estructurado, ser realista e incluir actividades variadas para aprovechar al máximo el viaje.</p>
+<p style="text-align: justify;"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, páginas webs oficiales, Google Maps, Google Earth, Word, etc.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796249420285-rsr9m1jhx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: organizar un viaje a una ciudad Europea de forma sostenible, distribuyendo las visitas y actividades de forma lógica y atractiva. El itinerario deberá estar bien estructurado, ser realista e incluir actividades variadas para aprovechar al máximo el viaje.</p>\n<p style=\"text-align: justify;\"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, páginas webs oficiales, Google Maps, Google Earth, Word, etc.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lq7b8-1jrp4scu7</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 3: Elaboración de los textos del folleto.</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3: Elaboración de los textos del folleto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 3: Elaboración de los textos del folleto.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lq7b8-1jrp4scu7</odePageId>
+      <odeBlockId>block-mx6oluwt-a0gvdyktd</odeBlockId>
+      <blockName>Elaboración de textos.</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lq7b8-1jrp4scu7</odePageId>
+          <odeBlockId>block-mx6oluwt-a0gvdyktd</odeBlockId>
+          <odeIdeviceId>idevice-1796249554876-dx5w5wnow</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: crear textos breves, atractivos y bien redactados en inglés para promocionar nuestro destino turístico. Utilizarán el vocabulario y las estructuras gramaticales trabajadas en clase, cuidando la claridad, la corrección y la organización de los textos.</p>
+<p style="text-align: justify;"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: Individual  + grupos de 3.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas</strong>:  páginas webs oficiales, Word, diccionarios online (WordReference, Cambridge) Deepl, etc.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796249554876-dx5w5wnow","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: crear textos breves, atractivos y bien redactados en inglés para promocionar nuestro destino turístico. Utilizarán el vocabulario y las estructuras gramaticales trabajadas en clase, cuidando la claridad, la corrección y la organización de los textos.</p>\n<p style=\"text-align: justify;\"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: Individual  + grupos de 3.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas</strong>:  páginas webs oficiales, Word, diccionarios online (WordReference, Cambridge) Deepl, etc.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lqrje-qm36jgb1h</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 4: Diseño del folleto y códigos QR.</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4: Diseño del folleto y códigos QR.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 4: Diseño del folleto y códigos QR.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lqrje-qm36jgb1h</odePageId>
+      <odeBlockId>block-mx6oplzi-hwnn2i5bl</odeBlockId>
+      <blockName>Diseño del folleto y códigos QR.</blockName>
+      <iconName>mi-qr_code_2</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lqrje-qm36jgb1h</odePageId>
+          <odeBlockId>block-mx6oplzi-hwnn2i5bl</odeBlockId>
+          <odeIdeviceId>idevice-1796249729933-ns494xpjo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: diseñar un folleto turístico digital atractivo y funcional, combinando textos, imágenes y recursos digitales, utilizando Canva. Además, incorporará códigos QR que permitan acceder a información complementaria, como mapas, ubicaciones o páginas de interés del destino.</p>
+<p style="text-align: justify;"><strong>Organización temporal</strong>: 2 sesiones (110 min aprox.)</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: Parejas/grupos de 3.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas</strong>: Canva, Google Chrome.</p>
+<figure class="exe-figure position-center" style="width: 1038px;"><img src="{{context_path}}/content/resources/90b050ad-09d8-9d3d-59c8-2617a7578987.jpg" title="Estudiantes trabajando de forma cooperativa con Canva" width="1038" height="692" alt="Estudiantes trabajando con Canva" />
+<figcaption class="figcaption"><span class="author">Almudena Canela - Imagen generada con Meta AI</span>. <span class="title"><em>Alumnos trabajando con Canva</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Elaboración propia mediante inteligencia artificial.</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796249729933-ns494xpjo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: diseñar un folleto turístico digital atractivo y funcional, combinando textos, imágenes y recursos digitales, utilizando Canva. Además, incorporará códigos QR que permitan acceder a información complementaria, como mapas, ubicaciones o páginas de interés del destino.</p>\n<p style=\"text-align: justify;\"><strong>Organización temporal</strong>: 2 sesiones (110 min aprox.)</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: Parejas/grupos de 3.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas</strong>: Canva, Google Chrome.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1038px;\"><img src=\"{{context_path}}/content/resources/90b050ad-09d8-9d3d-59c8-2617a7578987.jpg\" title=\"Estudiantes trabajando de forma cooperativa con Canva\" width=\"1038\" height=\"692\" alt=\"Estudiantes trabajando con Canva\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Almudena Canela - Imagen generada con Meta AI</span>. <span class=\"title\"><em>Alumnos trabajando con Canva</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Elaboración propia mediante inteligencia artificial.</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lquz6-mgh9qto6b</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 5: Revisión y entrega del folleto.</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 5: Revisión y entrega del folleto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 5: Revisión y entrega del folleto.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lquz6-mgh9qto6b</odePageId>
+      <odeBlockId>block-mx6ot2d9-r308srb0m</odeBlockId>
+      <blockName>Revisión y entrega.</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lquz6-mgh9qto6b</odePageId>
+          <odeBlockId>block-mx6ot2d9-r308srb0m</odeBlockId>
+          <odeIdeviceId>idevice-1796249891132-ozg849fk2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: revisar y mejorar el producto final para garantizar que cumple los requisitos de la actividad antes de su entrega. También se deberá comprobar la corrección de los textos en inglés, el diseño y el funcionamiento de los enlaces y códigos QR.</p>
+<p style="text-align: justify;"><strong>Organización temporal</strong>: 30 min aprox.</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, Canva, Microsoft Teams.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796249891132-ozg849fk2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: revisar y mejorar el producto final para garantizar que cumple los requisitos de la actividad antes de su entrega. También se deberá comprobar la corrección de los textos en inglés, el diseño y el funcionamiento de los enlaces y códigos QR.</p>\n<p style=\"text-align: justify;\"><strong>Organización temporal</strong>: 30 min aprox.</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: parejas/grupos de 3.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas</strong>: Google Chrome, Canva, Microsoft Teams.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lqz15-aqaadzm97</odePageId>
+  <odeParentPageId>page-mx6li8df-mhb1n2vpb</odeParentPageId>
+  <pageName>Tarea 6: Presentación en clase.</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 6: Presentación en clase.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Tarea 6: Presentación en clase.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lqz15-aqaadzm97</odePageId>
+      <odeBlockId>block-mx6owd6b-vrsv0l81n</odeBlockId>
+      <blockName>Presentación a compañeros.</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lqz15-aqaadzm97</odePageId>
+          <odeBlockId>block-mx6owd6b-vrsv0l81n</odeBlockId>
+          <odeIdeviceId>idevice-1796250045106-0eaoxap1i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Objetivo</strong>: compartir nuestro trabajo con los compañeros y desarrollar nuestras destrezas de expresión e interacción oral en inglés. La presentación se realizará en inglés, utilizando el folleto como apoyo visual y procurando expresarse con claridad, fluidez y confianza.</p>
+<p style="text-align: justify;"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong>: Grupo-clase.</p>
+<p style="text-align: justify;"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>
+<p style="text-align: justify;"><strong>Recursos Técnicos y Herramientas:</strong>  pizarra digital para proyectar el Canva.</p>
+<figure class="exe-figure position-center" style="width: 1038px;"><img src="{{context_path}}/content/resources/fe2d300a-8aec-b5b6-38fb-c84ae6523346.jpg" title="Alumnos presentando el folleto turístico en clase." width="1038" height="692" alt="Alumnos presentando el folleto turístico en clase." />
+<figcaption class="figcaption"><span class="author">Almudena Canela - Imagen generada con Meta AI</span>. <span class="title"><em>Alumnos presentando el folleto turístico en clase.</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Elaboración propia mediante inteligencia artificial</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796250045106-0eaoxap1i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Objetivo</strong>: compartir nuestro trabajo con los compañeros y desarrollar nuestras destrezas de expresión e interacción oral en inglés. La presentación se realizará en inglés, utilizando el folleto como apoyo visual y procurando expresarse con claridad, fluidez y confianza.</p>\n<p style=\"text-align: justify;\"><strong>Organización temporal</strong>: 1 sesión (55 min aprox.)</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong>: Grupo-clase.</p>\n<p style=\"text-align: justify;\"><strong>Espacio</strong>: aula ordinaria/ aula de informática. </p>\n<p style=\"text-align: justify;\"><strong>Recursos Técnicos y Herramientas:</strong>  pizarra digital para proyectar el Canva.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1038px;\"><img src=\"{{context_path}}/content/resources/fe2d300a-8aec-b5b6-38fb-c84ae6523346.jpg\" title=\"Alumnos presentando el folleto turístico en clase.\" width=\"1038\" height=\"692\" alt=\"Alumnos presentando el folleto turístico en clase.\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Almudena Canela - Imagen generada con Meta AI</span>. <span class=\"title\"><em>Alumnos presentando el folleto turístico en clase.</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Elaboración propia mediante inteligencia artificial</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lyz8d-ulzbox7w1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lyz8d-ulzbox7w1</odePageId>
+      <odeBlockId>block-mx6p6qlp-wulu6bfa0</odeBlockId>
+      <blockName>Asociación de tareas a criterios de evaluación.</blockName>
+      <iconName>mi-data_check</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lyz8d-ulzbox7w1</odePageId>
+          <odeBlockId>block-mx6p6qlp-wulu6bfa0</odeBlockId>
+          <odeIdeviceId>idevice-1796250529067-ct20nrvkj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace podéis consultar las diferentes tareas del proyecto asociadas a los criterios de evaluación que se van a tener en cuenta en cada una de ellas. </p>
+<p><a href="https://docs.google.com/document/d/14gAMiNwjorMCD_gY8VWZ9K51agUNZoVzn43as64b-vI/edit?usp=sharing" title="Asociación de tareas a criterios de evaluación.">Asociación de tareas a criterios de evaluación.</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796250529067-ct20nrvkj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace podéis consultar las diferentes tareas del proyecto asociadas a los criterios de evaluación que se van a tener en cuenta en cada una de ellas. </p>\n<p><a href=\"https://docs.google.com/document/d/14gAMiNwjorMCD_gY8VWZ9K51agUNZoVzn43as64b-vI/edit?usp=sharing\" title=\"Asociación de tareas a criterios de evaluación.\">Asociación de tareas a criterios de evaluación.</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6lzak3-9imb7aakj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6lzak3-9imb7aakj</odePageId>
+      <odeBlockId>block-mx6qd034-yo11af9pc</odeBlockId>
+      <blockName>¿Cómo vamos a evaluar?</blockName>
+      <iconName>mi-checklist</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6lzak3-9imb7aakj</odePageId>
+          <odeBlockId>block-mx6qd034-yo11af9pc</odeBlockId>
+          <odeIdeviceId>idevice-1796252500910-6c0myp15f</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><div class="fileAttachment-intro"><p style="text-align: justify;">A continuación, se presentan los instrumentos de evaluación que se utilizarán para valorar el grado de adquisición de los criterios. Para ello, se emplearán diferentes herramientas, concretamente una <strong>rúbrica</strong> <strong>analítica</strong>, una <strong>lista de cotejo</strong> y una <strong>escala de valoración</strong>, que permitirán evaluar de manera objetiva los aprendizajes y el desempeño del alumnado a lo largo de las diferentes sesiones de nuestro proyecto.</p></div><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Rúbrica Criterio 2.2 (Almudena Canela).pdf" download="Rúbrica Criterio 2.2 (Almudena Canela).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Rúbrica Criterio 2.2 (Almudena Canela).pdf</span>
+                    <span class="fileAttachment-meta">64 KB</span>
+                </span>
+            </a></li><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Lista Cotejo Criterio 6.1. (Almudena Canela).pdf" download="Lista Cotejo Criterio 6.1. (Almudena Canela).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Lista Cotejo Criterio 6.1. (Almudena Canela).pdf</span>
+                    <span class="fileAttachment-meta">55.4 KB</span>
+                </span>
+            </a></li><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Escala de valoración Criterio 2.3. (Almudena Canela).pdf" download="Escala de valoración Criterio 2.3. (Almudena Canela).pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Escala de valoración Criterio 2.3. (Almudena Canela).pdf</span>
+                    <span class="fileAttachment-meta">57.7 KB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796252500910-6c0myp15f","intro":"<p style=\"text-align: justify;\">A continuación, se presentan los instrumentos de evaluación que se utilizarán para valorar el grado de adquisición de los criterios. Para ello, se emplearán diferentes herramientas, concretamente una <strong>rúbrica</strong> <strong>analítica</strong>, una <strong>lista de cotejo</strong> y una <strong>escala de valoración</strong>, que permitirán evaluar de manera objetiva los aprendizajes y el desempeño del alumnado a lo largo de las diferentes sesiones de nuestro proyecto.</p>","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/Rúbrica Criterio 2.2 (Almudena Canela).pdf","filename":"Rúbrica Criterio 2.2 (Almudena Canela).pdf","mimeType":"application/pdf","size":65579,"title":"","description":""},{"url":"{{context_path}}/content/resources/Lista Cotejo Criterio 6.1. (Almudena Canela).pdf","filename":"Lista Cotejo Criterio 6.1. (Almudena Canela).pdf","mimeType":"application/pdf","size":56763,"title":"","description":""},{"url":"{{context_path}}/content/resources/Escala de valoración Criterio 2.3. (Almudena Canela).pdf","filename":"Escala de valoración Criterio 2.3. (Almudena Canela).pdf","mimeType":"application/pdf","size":59125,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6pjj2w-p1o04ylf5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos.</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6pjj2w-p1o04ylf5</odePageId>
+      <odeBlockId>block-mx6podvu-g27l45zv5</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6pjj2w-p1o04ylf5</odePageId>
+          <odeBlockId>block-mx6podvu-g27l45zv5</odeBlockId>
+          <odeIdeviceId>idevice-1796251352392-46llq0cqu</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Let's Plan Our Perfect Holiday!</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Recurso educativo de una Situación de Aprendizaje dirigida al alumnado de 2.º de ESO en la materia de Inglés. A través de un proyecto colaborativo, el alumnado investigará diferentes destinos turísticos y elaborará un folleto digital en inglés utilizando Canva para promocionarlos. Se trabajarán las destrezas comunicativas, la competencia digital, la creatividad y el respeto por la diversidad cultural mediante el uso responsable de herramientas digitales como Canva. </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Almudena Canela Moreno</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#4f9631;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
